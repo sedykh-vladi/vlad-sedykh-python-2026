@@ -1605,6 +1605,7 @@ name = "prime-monitor"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
+    { name = "certifi" },
     { name = "ipykernel" },
     { name = "jupyterlab" },
     { name = "matplotlib" },
@@ -1621,6 +1622,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
+    { name = "certifi" },
     { name = "ipykernel", specifier = ">=7.0" },
     { name = "jupyterlab", specifier = ">=4.4" },
     { name = "matplotlib", specifier = ">=3.10" },
